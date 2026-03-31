@@ -1,5 +1,9 @@
 # CDD-grupo12
 
+Materia: Ciencia de Datos - Catedra Rodriguez
+Grupo: 12
+Corrector: Axel Perez Machado
+
 Integrantes: 
 1) Martino Nervi 111829 manervi@fi.uba.ar
 2) Tomas Perez Dangelo 111834 tperezd@fi.uba.ar
