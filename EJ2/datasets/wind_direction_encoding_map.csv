@@ -1,0 +1,17 @@
+Wind_Direction,Wind_Direction_Encoded
+E,0
+ENE,1
+ESE,2
+N,3
+NE,4
+NNE,5
+NNW,6
+NW,7
+S,8
+SE,9
+SSE,10
+SSW,11
+SW,12
+W,13
+WNW,14
+WSW,15
