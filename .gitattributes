@@ -1,2 +1,2 @@
-EJ1/datasets/* filter=lfs diff=lfs merge=lfs -text
-EJ3/modelos/rf.pkl filter=lfs diff=lfs merge=lfs -text
+TP1/EJ1/datasets/* filter=lfs diff=lfs merge=lfs -text
+TP1/EJ3/modelos/rf.pkl filter=lfs diff=lfs merge=lfs -text
